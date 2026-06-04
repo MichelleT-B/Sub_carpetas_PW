@@ -1,0 +1,48 @@
+/* Estilos para la sección de Proyectos */
+.seccion-proyectos {
+    background-color: #f8f9fa; 
+    color: #212529;
+}
+
+.titulo-proyectos {
+    color: #1a1d20;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+/* Decoración estética de los textos */
+.frase-destacada {
+    color: #704282; 
+    font-size: 1.15rem;
+}
+
+.descripcion-proyecto {
+    text-align: justify;
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+/* Bloque gris de detalles internos */
+.detalles-proyecto {
+    background-color: #e9ecef;
+    border-left: 4px solid #704282; 
+    font-size: 0.95rem;
+}
+
+/* Efecto estético para los videos de YouTube */
+.sombra-video {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Etiquetas personalizadas */
+.bg-purple {
+    background-color: #704282 !important;
+    color: #ffffff;
+}
+
+.linea-divisora {
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    opacity: 1;
+}

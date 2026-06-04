@@ -1,0 +1,17 @@
+html {
+    scroll-behavior: smooth;
+}
+
+@import url('1. navbar/navbar.css');
+@import url('2. hero/hero.css');
+@import url('3. seccion_bio/bio.css');
+@import url('4. trayectoria/trayectoria.css');
+@import url('5. proyectos/proyectos.css');
+@import url('6. contactos/contactos.css');
+@import url('7. derechos/derechos.css');
+
+
+
+
+
+

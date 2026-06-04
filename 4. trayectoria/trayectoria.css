@@ -1,0 +1,41 @@
+/* Estilos para la sección de Trayectoria */
+.seccion-trayectoria {
+    background-color: #1a1d20; /* Fondo oscuro para contrastar */
+}
+
+.texto-blanco-titulo {
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+/* Control estricto de las tarjetas */
+.tarjeta-banda {
+    border: 1px solid rgba(0, 0, 0, 0.125);
+    border-radius: 0.25rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-banda:hover {
+    transform: translateY(-5px);
+}
+
+/* Forzar tamaño idéntico en fotos de las bandas */
+.foto-tarjeta {
+    width: 100%;
+    height: 200px; 
+    object-fit: cover; 
+}
+
+/* Estilo del botón azul de Bootstrap */
+.boton-sitio {
+    background-color: #007bff !important;
+    border-color: #007bff !important;
+    font-weight: 500;
+}
+
+.boton-sitio:hover {
+    background-color: #0056b3 !important;
+    border-color: #0056b3 !important;
+}
