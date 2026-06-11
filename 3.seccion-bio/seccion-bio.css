@@ -13,7 +13,7 @@
 /* El contenedor del marco decorativo */
 .contenedor-marco-foto {
     display: inline-block;
-    border: 4px solid #704282; /* Borde de color púrpura/magenta visible en image_ac7ae9.jpg */
+    border: 4px solid #704282;
     padding: 0; 
     background-color: transparent;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);

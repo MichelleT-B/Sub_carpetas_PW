@@ -1,0 +1,20 @@
+/* SECCIÓN DE DERECHOS (FOOTER) */
+.footer-derechos {
+    background-color: #111111; /* Un fondo negro profundo para cerrar la página */
+    color: #a0a0a0;            /* Texto gris claro sutil */
+    padding: 20px 0;           /* Espacio arriba y abajo del texto */
+    font-size: 0.9rem;         /* Letra ligeramente más pequeña y elegante */
+    border-top: 1px solid #222222; /* Una línea muy fina para separarlo de la sección de contactos */
+}
+
+/* Enlaces dentro del pie de página */
+.footer-derechos a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* Efecto al pasar el mouse por los enlaces */
+.footer-derechos a:hover {
+    color: #ffc107; 
+}
